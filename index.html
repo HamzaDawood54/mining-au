@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mining.com.au — Navigation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+
+  <!-- Breaking news bar -->
+  <div class="breaking-bar" id="breakingBar">
+    <div class="breaking-bar__inner">
+      <div class="breaking-bar__content">
+        <span class="breaking-bar__pill">Breaking</span>
+        <a href="#" class="breaking-bar__text">
+          Amazon to buy Globalstar to bolster Leo satellite business
+          <span class="breaking-bar__dot" aria-hidden="true">&bull;</span>
+          <span class="breaking-bar__time">15 minutes ago</span>
+        </a>
+      </div>
+      <button class="breaking-bar__close" id="breakingBarClose" aria-label="Dismiss breaking news">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M1 1L15 15M15 1L1 15" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Main header -->
+  <div class="main-header">
+    <div class="main-header__inner">
+
+      <a href="/" class="logo">
+        <img src="assets/logo.png" alt="Mining.com.au" class="logo__img">
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <ul class="main-nav__list">
+          <li class="main-nav__item"><a href="#" class="main-nav__link is-active">Home</a></li>
+          <li class="main-nav__item main-nav__item--dropdown">
+            <a href="#" class="main-nav__link">
+              Commodities
+              <svg class="chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </li>
+          <li class="main-nav__item main-nav__item--dropdown">
+            <a href="#" class="main-nav__link">
+              Regions
+              <svg class="chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </li>
+          <li class="main-nav__item"><a href="#" class="main-nav__link">Events</a></li>
+          <li class="main-nav__item"><a href="#" class="main-nav__link">Video</a></li>
+          <li class="main-nav__item"><a href="#" class="main-nav__link">Watchlist</a></li>
+          <li class="main-nav__item main-nav__item--dropdown">
+            <a href="#" class="main-nav__link">
+              View more
+              <svg class="chevron" width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="main-header__actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Search">
+          <img src="assets/search.svg" alt="" width="20" height="20">
+        </button>
+        <button class="btn-signin">Sign in</button>
+        <button class="icon-btn icon-btn--burger" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+          <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 1H22M0 8H22M0 15H22" stroke="white" stroke-width="1.5"/>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Ticker -->
+  <div class="ticker" aria-label="Market ticker">
+    <div class="ticker__track" id="tickerTrack">
+      <!-- items are duplicated via JS for seamless loop -->
+      <div class="ticker__item">
+        <span class="ticker__name">RIO.AX 118.32</span>
+        <img src="assets/sparkline-green.svg" alt="" class="ticker__spark">
+        <span class="ticker__pill ticker__pill--up">+1.54%</span>
+      </div>
+      <div class="ticker__item">
+        <span class="ticker__name">RIO.AX 118.32</span>
+        <img src="assets/sparkline-red.svg" alt="" class="ticker__spark">
+        <span class="ticker__pill ticker__pill--down">-0.77%</span>
+      </div>
+      <div class="ticker__item">
+        <span class="ticker__name">RIO.AX 118.32</span>
+        <img src="assets/sparkline-green.svg" alt="" class="ticker__spark">
+        <span class="ticker__pill ticker__pill--up">+1.54%</span>
+      </div>
+      <div class="ticker__item">
+        <span class="ticker__name">RIO.AX 118.32</span>
+        <img src="assets/sparkline-red.svg" alt="" class="ticker__spark">
+        <span class="ticker__pill ticker__pill--down">-0.77%</span>
+      </div>
+      <div class="ticker__item">
+        <span class="ticker__name">RIO.AX 118.32</span>
+        <img src="assets/sparkline-green.svg" alt="" class="ticker__spark">
+        <span class="ticker__pill ticker__pill--up">+1.54%</span>
+      </div>
+      <div class="ticker__item">
+        <span class="ticker__name">RIO.AX 118.32</span>
+        <img src="assets/sparkline-red.svg" alt="" class="ticker__spark">
+        <span class="ticker__pill ticker__pill--down">-0.77%</span>
+      </div>
+    </div>
+  </div>
+
+</header>
+
+<!-- Mobile / tablet slide-out menu -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile primary" hidden>
+  <ul class="mobile-nav__list">
+    <li><a href="#" class="is-active">Home</a></li>
+    <li><a href="#">Commodities</a></li>
+    <li><a href="#">Regions</a></li>
+    <li><a href="#">Events</a></li>
+    <li><a href="#">Video</a></li>
+    <li><a href="#">Watchlist</a></li>
+    <li><a href="#">View more</a></li>
+  </ul>
+</nav>
+
+<section class="newswire" aria-label="Newswire">
+  <div class="newswire__inner">
+
+    <a href="#" class="newswire__logo">
+      <img src="assets/mdf-logo.png" alt="MDF Global">
+    </a>
+
+    <button class="newswire__arrow newswire__arrow--prev" id="prevBtn" aria-label="Previous">
+      <img src="assets/chevron-left.svg" alt="">
+    </button>
+
+    <div class="newswire__viewport">
+      <ul class="newswire__track" id="newswireTrack">
+
+        <li class="newswire-card">
+          <p class="newswire-card__title">$2.6 million raise fuels American Uranium’s grow<span class="ellipsis">…</span></p>
+          <div class="newswire-card__meta">
+            <span class="newswire-card__badge">Gold</span>
+            <span class="newswire-card__dot">&middot;</span>
+            <span class="newswire-card__date">Sep 29, 2026</span>
+          </div>
+        </li>
+
+        <li class="newswire-card">
+          <p class="newswire-card__title">$2.6 million raise fuels American Uranium’s grow<span class="ellipsis">…</span></p>
+          <div class="newswire-card__meta">
+            <span class="newswire-card__badge">Gold</span>
+            <span class="newswire-card__dot">&middot;</span>
+            <span class="newswire-card__date">Sep 29, 2026</span>
+          </div>
+        </li>
+
+        <li class="newswire-card">
+          <p class="newswire-card__title"><span class="newswire-card__tag">Exclusive</span> $2.6 million raise fuels American Uranium’s<span class="ellipsis">…</span></p>
+          <div class="newswire-card__meta">
+            <span class="newswire-card__badge">Gold</span>
+            <span class="newswire-card__dot">&middot;</span>
+            <span class="newswire-card__date">Sep 29, 2026</span>
+          </div>
+        </li>
+
+        <li class="newswire-card">
+          <p class="newswire-card__title">$2.6 million raise fuels American Uranium’s grow<span class="ellipsis">…</span></p>
+          <div class="newswire-card__meta">
+            <span class="newswire-card__badge">Gold</span>
+            <span class="newswire-card__dot">&middot;</span>
+            <span class="newswire-card__date">Sep 29, 2026</span>
+          </div>
+        </li>
+
+        <li class="newswire-card">
+          <p class="newswire-card__title"><span class="newswire-card__tag">Exclusive</span> $2.6 million raise fuels American Uranium’s<span class="ellipsis">…</span></p>
+          <div class="newswire-card__meta">
+            <span class="newswire-card__badge">Gold</span>
+            <span class="newswire-card__dot">&middot;</span>
+            <span class="newswire-card__date">Sep 29, 2026</span>
+          </div>
+        </li>
+
+        <li class="newswire-card">
+          <p class="newswire-card__title">$2.6 million raise fuels American Uranium’s grow<span class="ellipsis">…</span></p>
+          <div class="newswire-card__meta">
+            <span class="newswire-card__badge">Gold</span>
+            <span class="newswire-card__dot">&middot;</span>
+            <span class="newswire-card__date">Sep 29, 2026</span>
+          </div>
+        </li>
+
+        <li class="newswire-card">
+          <p class="newswire-card__title">$2.6 million raise fuels American Uranium’s grow<span class="ellipsis">…</span></p>
+          <div class="newswire-card__meta">
+            <span class="newswire-card__badge">Gold</span>
+            <span class="newswire-card__dot">&middot;</span>
+            <span class="newswire-card__date">Sep 29, 2026</span>
+          </div>
+        </li>
+
+      </ul>
+    </div>
+
+    <button class="newswire__arrow newswire__arrow--next" id="nextBtn" aria-label="Next">
+      <img src="assets/chevron-right.svg" alt="">
+    </button>
+
+  </div>
+</section>
+
+<section class="hero">
+  <div class="hero__inner">
+
+    <!-- Heading + filter chips -->
+    <div class="hero__top">
+      <h1 class="hero__heading">Providing global mining information</h1>
+
+      <div class="chips" id="chipsRow">
+        <button class="chip chip--icon" aria-label="Filter options" type="button">
+          <img src="assets/sliders.svg" alt="">
+        </button>
+        <button class="chip is-active" type="button">All</button>
+        <button class="chip" type="button">Market Updates</button>
+        <button class="chip" type="button">Interviews</button>
+        <button class="chip" type="button">Critical Minerals</button>
+        <button class="chip" type="button">Energy Transition</button>
+        <button class="chip" type="button">Gold</button>
+        <button class="chip" type="button">Copper</button>
+        <button class="chip" type="button">ESG</button>
+        <button class="chip" type="button">Uranium</button>
+        <button class="chip chip--more" type="button">
+          More
+          <img src="assets/chevron-down.svg" alt="">
+        </button>
+      </div>
+    </div>
+
+    <!-- Main grid: Most Read | Featured | Latest News -->
+    <div class="hero__grid">
+
+      <!-- Most Read -->
+      <div class="panel panel--most-read">
+        <div class="panel__header">
+          <h2 class="panel__title"><span class="panel__dot"></span>Most read</h2>
+          <span class="badge badge--today">Today</span>
+          <button class="panel__collapse" id="mostReadCollapse" aria-label="Collapse most read" aria-expanded="true">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 6L8 11L13 6" stroke="#424242" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+        <ol class="most-read-list" id="mostReadList">
+          <li class="most-read-item">
+            <span class="most-read-item__num">01</span>
+            <a href="#" class="most-read-item__text">BHP flags major copper expansion as demand from AI a&hellip;</a>
+          </li>
+          <li class="most-read-item">
+            <span class="most-read-item__num">02</span>
+            <a href="#" class="most-read-item__text">BHP flags major copper expansion as demand from AI a&hellip;</a>
+          </li>
+          <li class="most-read-item">
+            <span class="most-read-item__num">03</span>
+            <a href="#" class="most-read-item__text">BHP flags major copper expansion as demand from AI a&hellip;</a>
+          </li>
+          <li class="most-read-item most-read-item--faded">
+            <span class="most-read-item__num">04</span>
+            <a href="#" class="most-read-item__text">BHP flags major copper expansion as demand from AI a&hellip;</a>
+          </li>
+        </ol>
+        <a href="#" class="view-all">View All
+            <span class="view-all__icon" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 3L10 7L5 11" stroke="#007E77" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+      </div>
+
+      <!-- Featured story -->
+      <div class="panel panel--featured">
+        <a href="#" class="featured-card">
+          <img src="assets/news-card-1.png" alt="Mining workers at a conference in Lisbon" class="featured-card__img">
+          <div class="featured-card__meta">
+            <span class="badge badge--gold">Gold</span>
+            <span class="featured-card__time">2 hours ago</span>
+          </div>
+          <h3 class="featured-card__title">The Future of Critical Minerals Supply Chains</h3>
+          <p class="featured-card__desc">How new investments and supply diversification and reshaping the global minerals landscape</p>
+        </a>
+
+        <!-- Mobile/tablet only: row of 3 thumbnails under featured -->
+        <div class="featured-related" id="featuredRelated">
+          <a href="#" class="mini-card">
+            <img src="assets/news-card-2.png" alt="">
+            <div class="mini-card__meta">
+              <span class="badge badge--gold">Gold</span>
+              <span class="mini-card__time">2 hours ago</span>
+            </div>
+            <p class="mini-card__title">Drilling begins at Hammer Metals&rsquo; Kalman Project</p>
+          </a>
+          <a href="#" class="mini-card">
+            <img src="assets/news-card-2.png" alt="">
+            <div class="mini-card__meta">
+              <span class="badge badge--gold">Gold</span>
+              <span class="mini-card__time">2 hours ago</span>
+            </div>
+            <p class="mini-card__title">Drilling begins at Hammer Metals&rsquo; Kalman Project</p>
+          </a>
+          <a href="#" class="mini-card">
+            <img src="assets/news-card-2.png" alt="">
+            <div class="mini-card__meta">
+              <span class="badge badge--gold">Gold</span>
+              <span class="mini-card__time">2 hours ago</span>
+            </div>
+            <p class="mini-card__title">Drilling begins at Hammer Metals&rsquo; Kalman Project</p>
+          </a>
+        </div>
+      </div>
+
+      <!-- Two stacked side posts (desktop only) -->
+      <div class="panel panel--side-posts">
+        <a href="#" class="side-post">
+          <img src="assets/news-card-2.png" alt="Drilling rig in the outback" class="side-post__img">
+          <div class="side-post__meta">
+            <span class="badge badge--gold">Gold</span>
+            <span class="side-post__time">2 hours ago</span>
+          </div>
+          <p class="side-post__title">Copper crunch looms as global demand out&hellip;</p>
+        </a>
+        <a href="#" class="side-post">
+          <img src="assets/news-card-2.png" alt="Drilling rig crew in the outback" class="side-post__img">
+          <div class="side-post__meta">
+            <span class="badge badge--gold">Gold</span>
+            <span class="side-post__time">2 hours ago</span>
+          </div>
+          <p class="side-post__title">Copper crunch looms as global demand out&hellip;</p>
+        </a>
+      </div>
+
+      <!-- Latest News -->
+      <div class="panel panel--latest-news">
+        <div class="panel__header">
+          <h2 class="panel__title"><span class="panel__dot"></span>Latest News</h2>
+          <span class="badge badge--live"><span class="badge--live__dot"></span>Live</span>
+        </div>
+        <ul class="latest-news-list">
+          <li class="latest-news-item">
+            <span class="latest-news-item__dot"></span>
+            <span class="latest-news-item__time">32m</span>
+            <a href="#" class="latest-news-item__text">BHP flags major copper expansion as demand from AI and electrification surges</a>
+          </li>
+          <li class="latest-news-item">
+            <span class="latest-news-item__dot"></span>
+            <span class="latest-news-item__time">50m</span>
+            <a href="#" class="latest-news-item__text">BHP flags major copper expansion as demand from AI and electrification surges</a>
+          </li>
+          <li class="latest-news-item">
+            <span class="latest-news-item__dot"></span>
+            <span class="latest-news-item__time">1h</span>
+            <a href="#" class="latest-news-item__text">BHP flags major copper expansion as demand from AI and electrification surges</a>
+          </li>
+          <li class="latest-news-item">
+            <span class="latest-news-item__dot"></span>
+            <span class="latest-news-item__time">2h</span>
+            <a href="#" class="latest-news-item__text">BHP flags major copper expansion as demand from AI and electrification surges</a>
+          </li>
+          <li class="latest-news-item latest-news-item--faded">
+            <span class="latest-news-item__dot"></span>
+            <span class="latest-news-item__time">3h</span>
+            <a href="#" class="latest-news-item__text">BHP flags major copper expansion as demand from AI and electrification surges</a>
+          </li>
+        </ul>
+        <a href="#" class="view-all">View All
+            <span class="view-all__icon" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 3L10 7L5 11" stroke="#007E77" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+      </div>
+
+      <!-- Newsletter signup (tablet/mobile only) -->
+      <div class="newsletter" id="newsletterBlock">
+        <h2 class="newsletter__title">Get the daily news free each day</h2>
+        <p class="newsletter__desc">Sign-up to get free daily news to your inbox</p>
+        <form class="newsletter__form" id="newsletterForm">
+          <input type="email" class="newsletter__input" placeholder="Enter email address" aria-label="Email address" required>
+          <button type="submit" class="newsletter__btn">Subscribe</button>
+        </form>
+      </div>
+
+      <!-- Bottom row: equal-width 4-col grid -->
+      <div class="hero__grid-bottom">
+
+      <!-- More Stories -->
+      <div class="panel panel--more-stories">
+        <div class="panel__header">
+          <h2 class="panel__title"><span class="panel__dot"></span>More Stories</h2>
+          <a href="#" class="view-all view-all--inline">View All
+            <span class="view-all__icon" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 3L10 7L5 11" stroke="#007E77" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+        </div>
+        <div class="story-list">
+          <a href="#" class="story-item">
+            <img src="assets/news-card-2.png" alt="" class="story-item__img">
+            <div class="story-item__body">
+              <div class="story-item__meta">
+                <span class="badge badge--gold">Gold</span>
+                <span class="story-item__time">2 hours ago</span>
+              </div>
+              <p class="story-item__title">Drilling begins at Hammer Metals&rsquo; Kalman Project</p>
+            </div>
+          </a>
+          <a href="#" class="story-item">
+            <img src="assets/drilling-aerial.png" alt="" class="story-item__img">
+            <div class="story-item__body">
+              <div class="story-item__meta">
+                <span class="badge badge--gold">Gold</span>
+                <span class="story-item__time">2 hours ago</span>
+              </div>
+              <p class="story-item__title">Ausenco-led study to deliver comprehensive ou&hellip;</p>
+            </div>
+          </a>
+          <a href="#" class="story-item">
+            <img src="assets/news-card-2.png" alt="" class="story-item__img">
+            <div class="story-item__body">
+              <div class="story-item__meta">
+                <span class="badge badge--gold">Gold</span>
+                <span class="story-item__time">2 hours ago</span>
+              </div>
+              <p class="story-item__title">Rapid Critical Metals expands silver footprint &hellip;</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Videos -->
+      <div class="panel panel--videos">
+        <div class="panel__header">
+          <h2 class="panel__title"><span class="panel__dot"></span>Videos</h2>
+          <a href="#" class="view-all view-all--inline">View All
+            <span class="view-all__icon" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 3L10 7L5 11" stroke="#007E77" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+        </div>
+        <div class="story-list">
+          <a href="#" class="story-item">
+            <span class="story-item__thumb-wrap">
+              <img src="assets/video-thumb.png" alt="" class="story-item__img">
+              <span class="play-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="rgba(0,0,0,0.5)"/><path d="M8 6.5L14 10L8 13.5V6.5Z" fill="white"/></svg>
+              </span>
+              <span class="duration-badge">12:07</span>
+            </span>
+            <div class="story-item__body">
+              <div class="story-item__meta">
+                <span class="badge badge--gold">Gold</span>
+                <span class="story-item__time">2 hours ago</span>
+              </div>
+              <p class="story-item__title">Lodestar unpacks drilling and discovery across t&hellip;</p>
+            </div>
+          </a>
+          <a href="#" class="story-item">
+            <span class="story-item__thumb-wrap">
+              <img src="assets/video-thumb.png" alt="" class="story-item__img">
+              <span class="play-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="rgba(0,0,0,0.5)"/><path d="M8 6.5L14 10L8 13.5V6.5Z" fill="white"/></svg>
+              </span>
+              <span class="duration-badge">12:07</span>
+            </span>
+            <div class="story-item__body">
+              <div class="story-item__meta">
+                <span class="badge badge--gold">Gold</span>
+                <span class="story-item__time">2 hours ago</span>
+              </div>
+              <p class="story-item__title">Lodestar unpacks drilling and discovery across t&hellip;</p>
+            </div>
+          </a>
+          <a href="#" class="story-item">
+            <span class="story-item__thumb-wrap">
+              <img src="assets/video-thumb.png" alt="" class="story-item__img">
+              <span class="play-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="rgba(0,0,0,0.5)"/><path d="M8 6.5L14 10L8 13.5V6.5Z" fill="white"/></svg>
+              </span>
+              <span class="duration-badge">12:07</span>
+            </span>
+            <div class="story-item__body">
+              <div class="story-item__meta">
+                <span class="badge badge--gold">Gold</span>
+                <span class="story-item__time">2 hours ago</span>
+              </div>
+              <p class="story-item__title">Lodestar unpacks drilling and discovery across t&hellip;</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Podcasts -->
+      <div class="panel panel--podcasts">
+        <div class="panel__header">
+          <h2 class="panel__title"><span class="panel__dot"></span>Podcasts</h2>
+          <a href="#" class="view-all view-all--inline">View All
+            <span class="view-all__icon" aria-hidden="true"><svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 3L10 7L5 11" stroke="#007E77" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+        </div>
+        <div class="story-list">
+          <a href="#" class="story-item">
+            <img src="assets/podcast-thumb.png" alt="" class="story-item__img">
+            <div class="story-item__body">
+              <div class="story-item__meta">
+                <span class="badge badge--gold">Gold</span>
+                <span class="story-item__time">2 hours ago</span>
+              </div>
+              <p class="story-item__title">Lodestar unpacks drilling discovery across three&hellip;</p>
+              <button class="listen-btn" type="button">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4 2.5L11 7L4 11.5V2.5Z" fill="currentColor"/></svg>
+                Listen Podcast
+              </button>
+            </div>
+          </a>
+          <a href="#" class="story-item">
+            <img src="assets/podcast-thumb.png" alt="" class="story-item__img">
+            <div class="story-item__body">
+              <div class="story-item__meta">
+                <span class="badge badge--gold">Gold</span>
+                <span class="story-item__time">2 hours ago</span>
+              </div>
+              <p class="story-item__title">Lodestar unpacks drilling discovery across three&hellip;</p>
+              <button class="listen-btn" type="button">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4 2.5L11 7L4 11.5V2.5Z" fill="currentColor"/></svg>
+                Listen Podcast
+              </button>
+            </div>
+          </a>
+          <a href="#" class="story-item">
+            <img src="assets/podcast-thumb.png" alt="" class="story-item__img">
+            <div class="story-item__body">
+              <div class="story-item__meta">
+                <span class="badge badge--gold">Gold</span>
+                <span class="story-item__time">2 hours ago</span>
+              </div>
+              <p class="story-item__title">Lodestar unpacks drilling discovery across three&hellip;</p>
+              <button class="listen-btn" type="button">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4 2.5L11 7L4 11.5V2.5Z" fill="currentColor"/></svg>
+                Listen Podcast
+              </button>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Ad banner (desktop only) -->
+      <div class="panel panel--ad">
+        <a href="#" class="ad-banner">
+          <img src="assets/ad-banner.png" alt="Advertisement">
+        </a>
+      </div>
+
+      </div><!-- /hero__grid-bottom -->
+
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
